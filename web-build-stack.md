@@ -23,5 +23,8 @@ Before building, load and follow these installed skills and tools:
   if skills disagree, the user's brief wins, then taste-skill.
 - algorithmic-art: when a hero or background needs original generative art (p5.js), use it instead of stock
   imagery or decorative blobs.
+- scroll-craft (also /scroll-craft): for premium scroll-driven, cinematic or "Apple-style" pages and layered
+  heroes. Build from the client's own or licensed photos; its kie.ai image generation is paid, so only use it
+  when the user has set KIE_AI_API_KEY and asked for generated imagery.
 If a skill or tool is not available, say which one and continue without it.
 Never invent testimonials, client logos, results or prices. Use clearly marked sample content instead.

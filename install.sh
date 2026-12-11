@@ -27,6 +27,8 @@ get https://github.com/Leonxlnx/taste-skill.git "$T/t" 952435f63acece7d2fcb4b4d3
   && cp -r "$T"/t/skills/taste-skill/. "$SK"/design-taste-frontend/ || fail "taste-skill"
 get https://github.com/anthropics/skills.git "$T/a" c82f95bc9d46711013adb11f692bcd915f559ce0 \
   && cp -r "$T"/a/skills/algorithmic-art "$SK"/ || fail "algorithmic-art"
+get https://github.com/nateherkai/scroll-craft.git "$T/sc" 75d81f74e83692add18cd7a8a8e078b8a887a579 \
+  && cp -r "$T"/sc/plugins/nateherk-design/skills/scroll-craft "$SK"/ || fail "scroll-craft"
 
 # MengTo/Skills: only the 29 web-design skills we chose (sparse download, about 36 MB instead of 351 MB)
 MENG_COMMIT=05c9baf082f31086c43b7d1d4824bba89c2974b4

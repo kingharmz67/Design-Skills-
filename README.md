@@ -15,6 +15,7 @@ which puts all of these into `~/.claude/skills`, so any website we build there u
 - MotionSites web builder: reference designs to build from
 - Taste Skill (`design-taste-frontend`): anti-slop rules and a browser finish gate
 - Algorithmic Art (Anthropic): original generative art with p5.js
+- Scroll Craft (`/scroll-craft`): premium scroll-driven landing pages and layered heroes
 - MengTo/Skills: 29 hand-picked web-design skills (glass, text reveals, shadows, page playbooks, anti-slop audits)
 
 Plus the **21st** MCP server (component library). Its API key lives in the environment's network secrets,
